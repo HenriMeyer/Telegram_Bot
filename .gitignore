@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.bak
+
+# python
+.venv/
+__pycache__/
+
+# personal search settings
+wohnungen.toml
+
+# runtime data
+data/
+logs/

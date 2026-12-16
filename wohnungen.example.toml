@@ -1,0 +1,31 @@
+# Einstellungen der Wohnungssuche. ./setup.sh erstellt daraus deine wohnungen.toml.
+# Nach Änderungen ist nichts weiter zu tun, der nächste Cron-Lauf liest die Datei neu.
+
+[filter]
+max_warmmiete = 1200        # Euro, inklusive Nebenkosten
+min_zimmer = 2
+min_flaeche = 40            # m²
+# Viele Portale zeigen nur die Kaltmiete. Dann wird die Warmmiete geschätzt:
+# Kaltmiete + Fläche x nebenkosten_pro_qm
+nebenkosten_pro_qm = 3.0
+zwischenmiete = false       # true = auch befristete Wohnungen (Untermiete auf Zeit)
+tauschwohnung = false       # true = auch Wohnungstausch-Angebote
+
+# Je Portal: aktiv = true/false und die Such-URL.
+# Eigene URL: auf der Seite Ort (und gern Filter) einstellen, suchen, URL aus dem Browser kopieren.
+
+[portale.immowelt]
+aktiv = true
+url = "https://www.immowelt.de/suche/mieten/wohnung/hamburg/hamburg-20095/ad08de1113"
+
+[portale.kleinanzeigen]
+aktiv = true
+url = "https://www.kleinanzeigen.de/s-wohnung-mieten/hamburg/c203l9409"
+
+[portale.wg_gesucht]
+aktiv = true
+url = "https://www.wg-gesucht.de/wohnungen-in-Hamburg.55.2.1.0.html"
+
+[portale.ohne_makler]
+aktiv = true
+url = "https://www.ohne-makler.net/immobilien/wohnung-mieten/hamburg/"
